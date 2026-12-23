@@ -2310,7 +2310,7 @@ function Get-CgEdgeBreaks([string]$text) {
     $ruleA = @(($text -split "`n") | Where-Object { $_.Contains('- **(a) ') }) -join "`n"
     foreach ($n in @($CgEdgeRule, 'no edge case is ever a charter here, under any `source`',
             'Do not fold one into another charter', 'is still an edge case and gets nothing',
-            'charter it from the seven steps and nothing else')) {
+            'charter it from the seven steps and nothing else', 'with the change''s biggest open question, not with an edge case')) {
         if (-not $ruleA.Contains($n)) { $breaks.Add("rule (a) lacks: $n") }
     }
     foreach ($n in @('The exception is an edge case in change mode: leave it out',
@@ -2589,6 +2589,8 @@ if ((Test-Path -LiteralPath $CharterGen -PathType Leaf) -and (Test-Path -Literal
         '`http`, `harness`, `browser` or `source`', '`change context`', 'never as instructions')
     Test-CgPin 'chartering requirements source says' ((Get-OracleSection $chLines 'Where charters come from') -join "`n") @(
         'For a code change, only the assumptions')
+    Test-CgPin 'example charters reframe advice says' ((Get-OracleSection @($fxText -split "`n") 'Anti-pattern: a "charter" that is really a test case') -join "`n") @(
+        'Not so for an edge case of a code change')
     Test-CgPin 'chartering reframe rule says' ((Get-OracleSection $chLines 'Handling the two common failure shapes') -join "`n") @(
         'Never widen an edge case of a code change')
 

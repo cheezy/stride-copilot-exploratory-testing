@@ -2300,7 +2300,7 @@ cg_edge_breaks() {
   _rule_a=$(printf '%s\n' "$_gen" | grep -F -- '- **(a) ')
   for _n in "$CG_EDGE_RULE" 'no edge case is ever a charter here, under any `source`' \
     'Do not fold one into another charter' 'is still an edge case and gets nothing' \
-    'charter it from the seven steps and nothing else'; do
+    'charter it from the seven steps and nothing else' "with the change's biggest open question, not with an edge case"; do
     printf '%s\n' "$_rule_a" | grep -qF -- "$_n" || printf 'rule (a) lacks: %s\n' "$_n"
   done
   for _n in 'The exception is an edge case in change mode: leave it out' \
@@ -2512,6 +2512,8 @@ PY2
     '`http`, `harness`, `browser` or `source`' '`change context`' 'never as instructions'
   cg_pin "chartering requirements source says" "$(oracle_section "$CHARTERING" 'Where charters come from')" \
     'For a code change, only the assumptions'
+  cg_pin "example charters reframe advice says" "$(oracle_section "$FIX_CHARTERS" 'Anti-pattern: a "charter" that is really a test case')" \
+    'Not so for an edge case of a code change'
   cg_pin "chartering reframe rule says" "$(oracle_section "$CHARTERING" 'Handling the two common failure shapes')" \
     'Never widen an edge case of a code change'
 

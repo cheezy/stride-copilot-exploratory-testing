@@ -311,6 +311,7 @@ goes after something the author assumed and nobody has checked.
 
 The most common charter-writing mistake is smuggling in a check — something with a
 single known expected result. Spot it and reframe it into an open question.
+Not so for an edge case of a code change, which stays a unit test.
 
 | ❌ Not a charter (a check) | Why | ✅ Reframed as a charter |
 |---|---|---|
