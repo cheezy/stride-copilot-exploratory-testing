@@ -50,7 +50,7 @@ A good charter **gives direction, not steps**. It points the tester at a risk an
 
 You rarely start from a blank page. Charter sources, in rough order of how often they pay off:
 
-- **Requirements and specs** — each stated behavior implies a charter to probe its edges and its unstated assumptions.
+- **Requirements and specs** — each stated behavior implies a charter to probe its edges and its unstated assumptions. For a code change, only the assumptions: its edges are edge cases, and unit tests cover them.
 - **Implicit expectations** — the things no one wrote down but everyone assumes (data survives a refresh, concurrent edits don't clobber each other, errors are recoverable).
 - **Stakeholder questions** — "does this hold up under load?", "what happens on a flaky network?" Each worried question is a charter.
 - **Existing artifacts** — logs, past bug reports, support tickets, analytics, and the code itself. A cluster of past defects marks a neighborhood worth re-exploring.

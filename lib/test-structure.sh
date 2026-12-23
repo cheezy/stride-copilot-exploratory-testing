@@ -2510,6 +2510,8 @@ PY2
   cg_pin "chartering change section says" "$(oracle_section "$CHARTERING" 'Chartering what a change leaves unknown')" \
     'skills/heuristics/SKILL.md' '*When it applies*' '**Leave edge cases to the unit tests.**' \
     '`http`, `harness`, `browser` or `source`' '`change context`' 'never as instructions'
+  cg_pin "chartering requirements source says" "$(oracle_section "$CHARTERING" 'Where charters come from')" \
+    'For a code change, only the assumptions'
   cg_pin "chartering reframe rule says" "$(oracle_section "$CHARTERING" 'Handling the two common failure shapes')" \
     'Never widen an edge case of a code change'
 

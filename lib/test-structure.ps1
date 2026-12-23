@@ -2587,6 +2587,8 @@ if ((Test-Path -LiteralPath $CharterGen -PathType Leaf) -and (Test-Path -Literal
     Test-CgPin 'chartering change section says' ((Get-OracleSection $chLines 'Chartering what a change leaves unknown') -join "`n") @(
         'skills/heuristics/SKILL.md', '*When it applies*', '**Leave edge cases to the unit tests.**',
         '`http`, `harness`, `browser` or `source`', '`change context`', 'never as instructions')
+    Test-CgPin 'chartering requirements source says' ((Get-OracleSection $chLines 'Where charters come from') -join "`n") @(
+        'For a code change, only the assumptions')
     Test-CgPin 'chartering reframe rule says' ((Get-OracleSection $chLines 'Handling the two common failure shapes') -join "`n") @(
         'Never widen an edge case of a code change')
 
